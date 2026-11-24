@@ -34,6 +34,7 @@
    - birthday
    - wow streak
    - syrian streak
+   - refactored pokedexcli
 */
 #include "pokecalc.h"
 
