@@ -35,6 +35,7 @@
    - wow streak
    - syrian streak
    - refactored pokedexcli
+   - it's streaky
 */
 #include "pokecalc.h"
 
