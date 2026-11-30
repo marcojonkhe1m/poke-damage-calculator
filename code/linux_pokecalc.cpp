@@ -36,6 +36,7 @@
    - syrian streak
    - refactored pokedexcli
    - it's streaky
+   - streakzorzz
 */
 #include "pokecalc.h"
 
