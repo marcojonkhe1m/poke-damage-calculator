@@ -3,40 +3,6 @@
    - saves
    - asset loading
 
-   - streaky comment
-   - got streak
-   - too streak this week
-   - streaky streak
-   - alas, streak again
-   - dr streak i presume
-   - streak
-   - the return of the streaky comment
-   - another day, another streak comment
-   - gotta streak
-   - omdat go niet mee werkt
-   - getting streaky with it
-   - geen house maar streak
-   - today is a day of streak
-   - I did code but still need streak
-   - first of the month streak
-   - made progress
-   - state streak
-   - streakers
-   - streaky steez
-   - some streak
-   - steak?! no, streak!!
-   - started the map command
-   - streakway to heaven
-   - unmarshal streak
-   - other priorities
-   - forever streak
-   - monday night streak
-   - birthday
-   - wow streak
-   - syrian streak
-   - refactored pokedexcli
-   - it's streaky
-   - streakzorzz
 */
 #include "pokecalc.h"
 
